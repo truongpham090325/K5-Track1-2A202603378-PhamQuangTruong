@@ -203,7 +203,3 @@ Chỉ áp dụng cho các lớp được phân loại là **bền** (giá trị 
 | Phân tích 8 lớp sản phẩm & phân loại giá trị loại 1/loại 2       | **AI hỗ trợ, người thực hiện quyết định phân loại**  | Mỗi lớp đều phải có "bằng chứng" cụ thể kèm nguồn; lớp nào không đủ chứng cứ thì ghi "chưa đủ bằng chứng"                                                    |
 | Kết luận độ dày lớp bọc & dự đoán                                | **Người thực hiện tự đánh giá và kết luận**          | Dựa trên bằng chứng thực nghiệm (Max bị sunset) chứ không theo cảm tính                                                                                      |
 | Kiểm tra tính cập nhật của thông tin                             | **AI hỗ trợ, người thực hiện xác nhận**              | Xác nhận tại thời điểm 30/11/2026: sự kiện sunset Max (3/11/2026) là mới nhất, được nhiều nguồn độc lập xác nhận                                             |
-
-**Cam kết trung thực:** Tôi **chưa trực tiếp sử dụng** Duolingo Max và **chưa tự khảo sát** người dùng. Mọi đánh giá về trải nghiệm người dùng trong bài đều được **trích dẫn từ các nguồn công khai** (Reddit, blog) và được ghi rõ là "trích dẫn", phân biệt với "giả thuyết phân tích" của tôi.
-
----
